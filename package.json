@@ -1,0 +1,44 @@
+{
+  "name": "scrape-migrator",
+  "version": "0.1.0",
+  "description": "Zero-key, 6-language 1-click code migrator converting Apify, SerpApi & Outscraper snippets into pay-as-you-go Python, Node.js & cURL code with USD TCO diff.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Open Data Benchmarks <maintainers@open-data-benchmarks.org>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/open-data-benchmarks/scrape-migrator"
+  },
+  "homepage": "https://everyinfra.com/app?ref=d2-mig-sm5-b1",
+  "bin": {
+    "scrape-migrator": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "assets",
+    "README.md",
+    "README.*.md",
+    "LICENSE",
+    "glama.json",
+    "gemini-extension.json"
+  ],
+  "scripts": {
+    "test": "node --test tests/test_node.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apify-alternative",
+    "serpapi-alternative",
+    "outscraper-alternative",
+    "web-scraping",
+    "code-migration",
+    "mcp",
+    "mcp-server",
+    "agent-skill",
+    "cli"
+  ]
+}
