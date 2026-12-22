@@ -1,5 +1,5 @@
 const APP_URL = "https://everyinfra.com/app?ref=d2-mig-sm5-b1";
-const DOCS_URL = "https://everyinfra.com/en/docs?ref=d2-mig-sm5-b1";
+const DOCS_URL = "https://everyinfra.com/app?ref=d2-mig-sm5-b1";
 
 export const MAPPING_CATALOG = [
   {

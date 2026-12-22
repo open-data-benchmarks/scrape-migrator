@@ -7,4 +7,4 @@ npx -y github:open-data-benchmarks/scrape-migrator convert old_script.py --calls
 ```
 
 - Google Maps **`$1.39/1K`** · TikTok **`$0.56/1K`** · Amazon **`$2.24/1K`** · YouTube 字幕 **`$0.56/1K`**。
-- 取得 API Key：[EveryInfra](https://everyinfra.com/app?ref=d2-mig-sm5-b1) · [API 文件](https://everyinfra.com/en/docs?ref=d2-mig-sm5-b1)
+- 取得 API Key：[EveryInfra](https://everyinfra.com/app?ref=d2-mig-sm5-b1) · [API 文件](https://everyinfra.com/app?ref=d2-mig-sm5-b1)

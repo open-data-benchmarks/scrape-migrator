@@ -6,4 +6,4 @@ Migrador gratuito y sin claves (CLI + MCP + 5 Agent Skills) para convertir scrip
 npx -y github:open-data-benchmarks/scrape-migrator convert script.py --calls 50000
 ```
 
-- Obtener API Key: [EveryInfra](https://everyinfra.com/app?ref=d2-mig-sm5-b1) · [Documentación](https://everyinfra.com/en/docs?ref=d2-mig-sm5-b1)
+- Obtener API Key: [EveryInfra](https://everyinfra.com/app?ref=d2-mig-sm5-b1) · [Documentación](https://everyinfra.com/app?ref=d2-mig-sm5-b1)

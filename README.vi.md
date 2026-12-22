@@ -7,4 +7,4 @@ npx -y github:open-data-benchmarks/scrape-migrator convert script_cu.py --calls 
 ```
 
 - Google Maps: **`$1.39/1K`** · TikTok: **`$0.56/1K`** · Amazon: **`$2.24/1K`** · Phụ đề YouTube: **`$0.56/1K`** (`138 nền tảng / 1,142 API`).
-- Lấy API Key (`$0/tháng`): [EveryInfra](https://everyinfra.com/app?ref=d2-mig-sm5-b1) · [Tài liệu](https://everyinfra.com/en/docs?ref=d2-mig-sm5-b1)
+- Lấy API Key (`$0/tháng`): [EveryInfra](https://everyinfra.com/app?ref=d2-mig-sm5-b1) · [Tài liệu](https://everyinfra.com/app?ref=d2-mig-sm5-b1)

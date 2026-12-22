@@ -34,4 +34,4 @@ uvx scrape-migrator convert old_script.py
 npx skills add open-data-benchmarks/scrape-migrator --all
 ```
 
-Need a pay-as-you-go API key (`$0/mo`, per-key spend caps)? **[Get API Key →](https://everyinfra.com/app?ref=d2-mig-sm5-b1)** · [API Docs](https://everyinfra.com/en/docs?ref=d2-mig-sm5-b1)
+Need a pay-as-you-go API key (`$0/mo`, per-key spend caps)? **[Get API Key →](https://everyinfra.com/app?ref=d2-mig-sm5-b1)**
