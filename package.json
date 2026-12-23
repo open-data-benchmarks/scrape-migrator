@@ -9,7 +9,7 @@
     "type": "git",
     "url": "https://github.com/open-data-benchmarks/scrape-migrator"
   },
-  "homepage": "https://everyinfra.com/app?ref=d2-mig-sm5-b1",
+  "homepage": "https://everyinfra.com/app?ref=d2-mig-sm5-b1&ui_locales=en",
   "bin": {
     "scrape-migrator": "./bin/cli.mjs"
   },

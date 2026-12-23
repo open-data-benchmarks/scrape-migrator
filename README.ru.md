@@ -8,4 +8,4 @@ npx -y github:open-data-benchmarks/scrape-migrator convert old_script.py --calls
 
 - Google Maps (`compass/crawler-google-places` / `serpapi engine=google_maps` / `outscraper`) → **`$1.39 / 1K`**
 - TikTok → **`$0.56 / 1K`** · Amazon → **`$2.24 / 1K`** · YouTube субтитры → **`$0.56 / 1K`**
-- Получить ключ (`$0/мес`): [EveryInfra](https://everyinfra.com/app?ref=d2-mig-sm5-b1) | [Документация](https://everyinfra.com/app?ref=d2-mig-sm5-b1)
+- Получить ключ (`$0/мес`): [EveryInfra](https://everyinfra.com/app?ref=d2-mig-sm5-b1&ui_locales=en) | [Документация](https://everyinfra.com/app?ref=d2-mig-sm5-b1&ui_locales=en)
