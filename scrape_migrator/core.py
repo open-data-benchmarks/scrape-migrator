@@ -2,8 +2,8 @@ from __future__ import annotations
 import json, re
 from typing import Any
 
-APP_URL = "https://everyinfra.com/app?ref=d2-mig-sm5-b1&ui_locales=en"
-DOCS_URL = "https://everyinfra.com/app?ref=d2-mig-sm5-b1&ui_locales=en"
+APP_URL = "https://everyinfra.com/en/docs?ref=d2-smig-docs-1228"
+DOCS_URL = "https://everyinfra.com/en/docs?ref=d2-smig-docs-1228"
 
 MAPPING_CATALOG: list[dict[str, Any]] = [
     {"id": "apify_google_maps", "source_provider": "apify", "pattern": re.compile(r"compass/crawler-google-places|apify/google-maps|google-maps-scraper", re.I), "target_endpoint": "https://api.everyinfra.com/api/v1/social/google_maps_reviews/search", "payload": {"keyword": "specialty coffee Austin TX"}, "source_usd_1k": 4.00, "target_usd_1k": 1.39},

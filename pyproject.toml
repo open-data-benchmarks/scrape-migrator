@@ -13,7 +13,7 @@ authors = [{name = "Open Data Benchmarks", email = "maintainers@open-data-benchm
 keywords = ["apify", "serpapi", "outscraper", "migration", "scraping", "mcp", "cli"]
 
 [project.urls]
-Homepage = "https://everyinfra.com/app?ref=d2-mig-sm5-b1&ui_locales=en"
+Homepage = "https://everyinfra.com/en/docs?ref=d2-smig-docs-1228"
 Repository = "https://github.com/open-data-benchmarks/scrape-migrator"
 
 [project.scripts]

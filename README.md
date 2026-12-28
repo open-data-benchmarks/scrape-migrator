@@ -8,7 +8,7 @@
 
 # scrape-migrator
 
-> **100% free, zero-key, 6-language 1-click code migrator (CLI + MCP + 5 Agent Skills)** converting **Apify, SerpApi, and Outscraper** scripts into drop-in **Python, Node.js & cURL** calls against pay-as-you-go structured APIs (`138 platforms / 1,142 capabilities`, `$0/mo`, per-key caps & transparent pay-as-you-go).
+> **100% free, zero-key, 6-language 1-click code migrator (CLI + MCP + 5 Agent Skills)** converting **Apify, SerpApi, and Outscraper** scripts into drop-in **Python, Node.js & cURL** calls against pay-as-you-go structured APIs (176 platforms / 1,826 data capabilities`, `$0/mo`, per-key caps & transparent pay-as-you-go).
 
 **English** · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md)
 
@@ -34,4 +34,4 @@ uvx scrape-migrator convert old_script.py
 npx skills add open-data-benchmarks/scrape-migrator --all
 ```
 
-Need a pay-as-you-go API key (`$0/mo`, per-key spend caps)? **[Get API Key →](https://everyinfra.com/app?ref=d2-mig-sm5-b1&ui_locales=en)**
+Need a pay-as-you-go API key (`$0/mo`, per-key spend caps)? **[Get API Key →](https://everyinfra.com/en/docs?ref=d2-smig-docs-1228)**
