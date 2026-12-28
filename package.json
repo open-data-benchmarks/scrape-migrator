@@ -1,6 +1,6 @@
 {
   "name": "scrape-migrator",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-key, 6-language 1-click code migrator converting Apify, SerpApi & Outscraper snippets into pay-as-you-go Python, Node.js & cURL code with USD TCO diff.",
   "type": "module",
   "license": "MIT",

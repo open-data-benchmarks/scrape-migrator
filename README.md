@@ -35,3 +35,5 @@ npx skills add open-data-benchmarks/scrape-migrator --all
 ```
 
 Need a pay-as-you-go API key (`$0/mo`, per-key spend caps)? **[Get API Key →](https://everyinfra.com/en/docs?ref=d2-smig-docs-1228)**
+
+<!-- mcp-name: io.github.open-data-benchmarks/scrape-migrator -->
