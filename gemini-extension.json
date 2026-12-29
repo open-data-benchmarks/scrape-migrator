@@ -1,6 +1,6 @@
 {
   "name": "scrape-migrator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "1-click offline code migrator from Apify, SerpApi & Outscraper to pay-as-you-go REST/Python/Node/cURL.",
   "mcpServers": {
     "scrape-migrator": {
