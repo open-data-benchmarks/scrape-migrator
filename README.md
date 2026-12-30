@@ -8,7 +8,7 @@
 
 # scrape-migrator
 
-> **100% free, zero-key, 6-language 1-click code migrator (CLI + MCP + 5 Agent Skills)** converting **Apify, SerpApi, and Outscraper** scripts into drop-in **Python, Node.js & cURL** calls against pay-as-you-go structured APIs (183 platforms / 1,872 data capabilities`, `$0/mo`, per-key caps & transparent pay-as-you-go).
+> **100% free, zero-key, 6-language 1-click code migrator (CLI + MCP + 5 Agent Skills)** converting **Apify, SerpApi, and Outscraper** scripts into drop-in **Python, Node.js & cURL** calls against pay-as-you-go structured APIs (183 platforms / 1,873 data capabilities`, `$0/mo`, per-key caps & transparent pay-as-you-go).
 
 **English** · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Tiếng Việt](README.vi.md) · [繁體中文](README.zh-TW.md) · [Español](README.es.md)
 

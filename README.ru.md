@@ -1,6 +1,6 @@
 # scrape-migrator (Русский)
 
-Бесплатный локальный CLI + MCP + 5 Agent Skills для миграции кода с **Apify, SerpApi и Outscraper** на оплату по факту (**EveryInfra**: 183 платформ / 1,872 возможностей, `$0/мес`, лимиты на каждый ключ).
+Бесплатный локальный CLI + MCP + 5 Agent Skills для миграции кода с **Apify, SerpApi и Outscraper** на оплату по факту (**EveryInfra**: 183 платформ / 1,873 возможностей, `$0/мес`, лимиты на каждый ключ).
 
 ```bash
 npx -y github:open-data-benchmarks/scrape-migrator convert old_script.py --calls 50000

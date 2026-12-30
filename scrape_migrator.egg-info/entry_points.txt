@@ -1,0 +1,2 @@
+[console_scripts]
+scrape-migrator = scrape_migrator.cli:main

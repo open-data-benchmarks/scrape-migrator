@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+scrape_migrator/__init__.py
+scrape_migrator/cli.py
+scrape_migrator/core.py
+scrape_migrator.egg-info/PKG-INFO
+scrape_migrator.egg-info/SOURCES.txt
+scrape_migrator.egg-info/dependency_links.txt
+scrape_migrator.egg-info/entry_points.txt
+scrape_migrator.egg-info/top_level.txt
+tests/test_python.py
