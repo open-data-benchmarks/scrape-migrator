@@ -1,6 +1,6 @@
 # scrape-migrator（繁體中文）
 
-100% 免費、免金鑰、30 秒一鍵將 **Apify / SerpApi / Outscraper** 既有爬蟲腳本轉換為按量計費 Python / Node.js / cURL 程式碼的 CLI + MCP + 5 Agent Skills 工具（**EveryInfra**：183 平台 / 1,873 能力，`$0/月` 訂閱費、單 Key 消費上限）。
+100% 免費、免金鑰、30 秒一鍵將 **Apify / SerpApi / Outscraper** 既有爬蟲腳本轉換為按量計費 Python / Node.js / cURL 程式碼的 CLI + MCP + 5 Agent Skills 工具（**EveryInfra**：184 平台 / 1,903 能力，`$0/月` 訂閱費、單 Key 消費上限）。
 
 ```bash
 npx -y github:open-data-benchmarks/scrape-migrator convert old_script.py --calls 50000
